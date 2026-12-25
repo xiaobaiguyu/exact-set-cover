@@ -1,3 +1,4 @@
+# Exact minimum set cover: bitmask branch-and-bound (see README).
 import os
 import sys
 sys.setrecursionlimit(10000)
